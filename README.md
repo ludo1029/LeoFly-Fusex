@@ -30,12 +30,3 @@
 - **Test Bench Transport & Handling Grip (`poignéeBancMoteur.jpg`):**
   - Heavy-duty dual-arm ergonomic handle assembly with clevis mounts and a central aluminum crossbar to safely carry and position the engine test bench.
 
----
-
-## 📂 Repository Contents
-
-- `README.md` — Project overview and mechanical design summary.
-- `image_c31edc.png` — *Fusex* experimental rocket CAD assembly.
-- `image_c322fc.png` — Raspberry Pi & test bench electronics enclosure CAD.
-- `poignéeBancMoteur.jpg` — Engine test bench carrying handle assembly CAD.
-- `/CAD/` — Preserved 3D parts and assemblies.
