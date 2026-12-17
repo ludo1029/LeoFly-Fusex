@@ -9,7 +9,7 @@
 
 ### 1. Experimental Rocket (*Fusex*) — Airframe & Propulsion Integration
 <p align="center">
-  <img src="image_c31edc.png" alt="Fusex Rocket Assembly" width="65%" />
+  <img src="fusex.png" alt="Fusex Rocket Assembly" width="65%" />
 </p>
 
 - **Structural & Internal Architecture:** Contributed for 6 months to the mechanical design of an experimental sounding rocket (*Fusex*), including the fuselage tube, internal centering rings/bulkheads, and fin assembly.
@@ -20,8 +20,8 @@
 ### 2. Engine Test Bench — Electronics Enclosure & Handling System
 
 <p align="center">
-  <img src="image_c322fc.png" alt="Raspberry Pi & Test Bench Electronics Enclosure" width="48%" />
-  <img src="poignéeBancMoteur.jpg" alt="Engine Test Bench Ergonomic Handle" width="48%" />
+  <img src="boitier.png" alt="Raspberry Pi & Test Bench Electronics Enclosure" width="48%" />
+  <img src="poignéeBancMoteur.png" alt="Engine Test Bench Ergonomic Handle" width="48%" />
 </p>
 
 - **Test Bench Electronics Housing (`image_c322fc.png`):**
